@@ -74,5 +74,10 @@ ia_gutenberg.register_document(modname, "programmable_codex", {
         return itemstack:get_meta():get_string("text")
     end,
 
-    recipe = ia_gutenberg.get_standard_recipe(ia_gutenberg.recipe_tiers.POWERED or 3, {"fireflies:firefly_bottle"}),
+    recipe = ia_gutenberg.get_standard_recipe(ia_gutenberg.recipe_tiers.POWERED or 3, {
+	    "default:diamond",
+            "default:gold_ingot",
+	    "default:obsidian_shard",
+	    "fireflies:firefly_bottle",
+    }),
 })
